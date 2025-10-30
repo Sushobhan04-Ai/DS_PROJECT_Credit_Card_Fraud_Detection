@@ -1,0 +1,2 @@
+Credit Card Fraud Detection
+This project focuses on building a machine learning model to detect fraudulent credit card transactions. It involves data preprocessing, exploratory data analysis, and implementing classification algorithms such as Logistic Regression, Decision Trees, and Naive Bayes to identify fraudulent activity effectively. The goal is to reduce false positives and accurately flag suspicious transactions to help prevent financial fraud.
